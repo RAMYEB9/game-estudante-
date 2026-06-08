@@ -1,0 +1,232 @@
+
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projeto Jogo Acadêmico</title>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  </head>
+  <body>
+    <header class="cabecalho" >
+      <p class="logo">Jogo.Universitario</p>
+      <div class="icone" id="btn-menu">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <nav aria-label="Menu principal" id="menu">
+        <ul>
+          <li><a href="#home">Home</a></li> 
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#participantes">Equipe</a></li>
+        </ul>
+      </nav>
+    
+
+      <a href="https://beyalba.itch.io/aventuras-da-estudante" class="btn-jogar" target="_blank">Jogar</a>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section aria-labelledby="hero-titulo" id="home">
+        <header  data-aos="fade-up"
+     data-aos-anchor-placement="top-bottom">
+          <p><strong>Lançamento:</strong> 2026</p>
+          <h1 id="hero-titulo">A Estudante Universitaria</h1>
+          <p class="texto">
+            Um jogo de platafora em que ela enfrenta inimigos e obstáculos inesperados ao longo do caminho
+            até chegar na faculdade.
+            A cada passo, ela supera os desafios com deteminação,seguindo firme até alcançar su objetivo final: chegar na faculdade e se formar.
+              
+          </p>
+        </header>
+
+        <div class="acoes" data-aos="fade-right">
+          <!-- <button type="button" >▶ Jogar</button> -->
+          <a href="https://beyalba.itch.io/aventuras-da-estudante" target="_blank">▶ Baixar ou Jogar</a>
+        </div>
+
+        
+
+        <figure data-aos="fade-right">
+          <img src="img/Captura de tela.png" alt="Cena do jogo acadêmico" />
+        </figure>
+      </section>
+
+      <!-- MUNDO -->
+      <section class="mundo">
+        <figure data-aos="fade-right">
+          <img src="img/Caneca_Cafe.png" alt="Ambiente do mundo do jogo" />
+        </figure>
+
+        <div data-aos="fade-right">
+          <p><span>O mundo</span></p>
+          <h2 id="mundo-titulo">Bem-vindo ao Jogo Universitario</h2>
+          <p>
+             Jogo de plataforma 2D que se passa em um ambiente universitário, onde o jogador controla uma estudante universitária que enfrenta desafios e obstáculos para chegar à faculdade. O jogo é projetado para ser divertido e envolvente, com gráficos coloridos e uma trilha sonora animada. O objetivo do jogo é superar os desafios e chegar à faculdade, onde a estudante pode se formar e alcançar seus objetivos acadêmicos.
+          </p>
+
+          <ol>
+            <li>Campo para explorar</li>
+            <li>Jogo muito divertido</li>
+            <li>Ajuda a estudante superar os desafios</li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- GALERIA -->
+      <section aria-labelledby="galeria-titulo" id="galeria">
+        <h2 id="galeria-titulo">Capturas in-game</h2>
+
+        <ul class="galeria" data-aos="fade-right">
+          <li>
+            <figure data-aos="fade-right">
+              <img src="img/jogo.png" alt="Rua neon no distrito Kabuki à noite" />
+              <figcaption>
+                <span>Dentro do jogo</span>
+                <span>01/03</span>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li>
+            <figure data-aos="fade-right">
+              <img
+                src="img/xicara.png"
+                alt="xicara de café gigante com um personagem em cima, enfrentando a estudante universitária"
+              />
+              <figcaption>
+                <span>xicara de Café</span>
+                <span>02/03</span>
+              </figcaption>
+            </figure>
+          </li>
+
+          <li>
+            <figure data-aos="fade-right">
+              <img class="mochila"
+                src="img/mochila.png"
+                alt="Personagem nos telhados futuristas"
+              />
+              <figcaption>
+                <span>mochila da estudante</span>
+                <span>03/03</span>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+      </section>
+
+      <!-- EQUIPE -->
+      <section id="participantes">
+        <h2 id="equipe-titulo">Equipe</h2>
+
+        <ul class="equipe">
+          <li data-aos="fade-right">
+            <article>
+              <header>
+                 <p>ID: 1</p>
+               
+              </header>
+              <h3>Gabriel Viana de Almeida</h3>
+              <p class="cargo">Gestão e documentação</p>
+              <!-- <p class="ra"></p> -->
+            </article>
+          </li>
+
+          <li data-aos="fade-right">
+            <article>
+              <header>
+                <p>ID: 2</p>
+                
+              </header>
+              <h3>Luis Antonio Gomez Gaspar</h3>
+              <p class="cargo">Level Designer</p>
+              <!-- <p class="ra">RA </p> -->
+            </article>
+          </li>
+
+          <li data-aos="fade-right">
+            <article>
+              <header>
+                <p>ID: 3</p>
+                
+              </header>
+              <h3>João Gabriel Oliveira Botelho</h3>
+              <p class="cargo">Level Designer</p>
+              <!-- <p class="ra"> </p> -->
+            </article>
+          </li>
+
+          <li data-aos="fade-right">
+            <article>
+              <header>
+                <p>ID: 4</p>  
+              </header>
+              <h3>  Lucas de Moraes Santos Baptista</h3>
+              <p class="cargo">Programação</p>
+              <!-- <p class="ra">RA </p> -->
+            </article>
+          </li>
+
+           <li data-aos="fade-right">
+            <article>
+              <header>
+                <p>ID: 5</p>  
+              </header>
+              <h3>  Beymar Albarez Avalos</h3>
+              <p class="cargo">Programação Web/Publicação</p>
+              <!-- <p class="ra">RA </p> -->
+            </article>
+          </li>
+
+           <li data-aos="fade-right">
+            <article>
+              <header>
+                <p>ID: 6</p>  
+              </header>
+              <h3>Leonardo Barreto de Sousa Troguilho  </h3>
+              <p class="cargo">Audiovisual</p>
+              <!-- <p class="ra">RA  </p> -->
+            </article>
+          </li>
+
+           <li data-aos="fade-right">
+            <article>
+              <header>
+                <p>ID: 7</p>  
+              </header>
+              <h3>  Eduardo Andrade do Vale</h3>
+              <p class="cargo">Programação e Web</p>
+              <!-- <p class="ra">RA  </p> -->
+            </article>
+          </li>
+
+           <li data-aos="fade-right">
+            <article>
+              <header>
+                <p>ID: 8 </p>  
+              </header>
+              <h3>Henrique Luciano Pires</h3>
+              <p class="cargo">Assets e arte visual</p>
+              <!-- <p class="ra">RA </p> -->
+            </article>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer data-aos="fade-right">
+      <p>© 2026 Jogo Acadêmico</p>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js">
+    </script>
+    <script src="script.js"></script>
+   
+  </body>
+</html>
+
